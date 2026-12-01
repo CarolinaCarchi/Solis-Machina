@@ -8,6 +8,7 @@ the intersection of environmental conservation, computer
 science, and sustainable engineering.
 
 ![Arduino](https://img.shields.io/badge/Arduino-365D40?style=flat&logo=arduino&logoColor=white)
+![Tinkercad](https://img.shields.io/badge/Autodesk_Tinkercad-365D40?style=flat)
 ![Robotics](https://img.shields.io/badge/Robotics-365D40)
 ![Embedded Systems](https://img.shields.io/badge/Embedded_Systems-365D40)
 ![Sustainability](https://img.shields.io/badge/Sustainability-819C78)
@@ -72,6 +73,11 @@ could also contribute to the restoration of ecosystems.
 | Wheels | Mechanical mobility |
 | Breadboard | Electronic circuit prototyping |
 | Jumper wires | Electrical connections |
+| Autodesk Tinkercad | Virtual circuit design and simulation |
+| HC-SR04 ultrasonic sensor | Distance measurement |
+| Transistors | Electronic switching and motor control |
+| Resistor | Current regulation within the circuit |
+| Push button | User input |
 
 ### Technical Concepts
 
@@ -83,36 +89,63 @@ could also contribute to the restoration of ecosystems.
 - Robotics
 - Sustainable engineering
 
+
 ## Development Process
 
-I approached Solis Machina as an introductory robotics
-prototype, connecting my environmental interests with
-hands-on experience in hardware and software.
+I approached Solis Machina through an iterative
+engineering process, beginning with virtual circuit
+design before transitioning to physical hardware.
 
-The development process involved:
+### Phase 1 — Conceptualization
 
-1. Conceptualizing a rover inspired by reforestation
-   and environmental conservation.
-2. Identifying the electronic and mechanical components
-   needed for a mobile prototype.
-3. Prototyping electronic connections using a breadboard
-   and Arduino UNO.
-4. Exploring motor control and sensor integration.
-5. Assembling and testing the rover's mobility.
-6. Presenting the project and its broader environmental
-   purpose.
+I developed the concept of a Lorax-inspired,
+solarpunk rover that could eventually contribute
+to reforestation and biodiversity restoration.
 
-The project allowed me to explore how computational
-instructions could interact with physical components
-to produce movement in the real world.
+### Phase 2 — Circuit Design and Simulation
 
-## Prototype Construction
+Before assembling the physical hardware, I used
+Autodesk Tinkercad Circuits to design, simulate,
+and test my electronic circuit.
 
-![Arduino Rover Construction](roverPicBuild.jpg)
+The virtual prototype incorporated an Arduino UNO,
+an HC-SR04 ultrasonic sensor, DC motors, transistors,
+a resistor, a push button, and a breadboard.
 
-*Figure 1. Early prototyping of Solis Machina using an
-Arduino UNO, ultrasonic sensor, DC geared motors,
-wheels, a breadboard, and jumper wires.*
+Using Tinkercad allowed me to explore circuit
+connections and component interactions before
+transitioning to physical hardware.
+
+![Tinkercad Circuit Simulation](rover-tinkercad.png)
+
+*Figure 1. Virtual circuit prototype developed and
+tested using Autodesk Tinkercad Circuits.*
+
+### Phase 3 — Physical Prototyping
+
+After experimenting with the virtual circuit, I
+transitioned to physical hardware using an Arduino UNO,
+a breadboard, jumper wires, an ultrasonic sensor,
+and DC geared motors.
+
+This stage allowed me to explore the relationship
+between simulated circuits and real-world electronic
+components.
+
+![Physical Rover Prototype](roverPicBuild.jpg)
+
+*Figure 2. Physical electronic prototyping and
+hardware integration for Solis Machina.*
+
+### Phase 4 — Testing and Presentation
+
+I tested the rover's mobility and presented the
+project alongside my broader environmental vision
+of using technology to support reforestation in Ecuador.
+
+The working mobility prototype represented an
+initial step toward the larger concept of an
+automated tree-planting rover.
 
 ## Reflections and Limitations
 
@@ -139,6 +172,17 @@ Looking back at this project as a Computer Science
 student, I appreciate the importance of incremental
 development, experimentation, testing, and understanding
 the limitations of a prototype.
+
+Using Tinkercad before assembling the physical rover
+introduced me to the importance of simulation in
+engineering. Virtual prototyping provided an opportunity
+to experiment with circuit design before working with
+physical components.
+
+This experience helped me see the transition
+from a conceptual design to a physical system, as well
+as the importance of testing, debugging, and iterative
+development in both hardware and software engineering.
 
 ## Future Improvements
 
