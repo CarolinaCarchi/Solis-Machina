@@ -149,6 +149,49 @@ initial step toward the larger concept of an
 automated tree-planting rover.
 
 
+## Software Implementation and Obstacle Avoidance
+
+Solis Machina was programmed using Arduino C/C++ to
+control its motors, process ultrasonic sensor readings,
+and implement basic autonomous obstacle avoidance.
+
+The rover uses an HC-SR04 ultrasonic sensor to measure
+the distance between itself and surrounding objects.
+
+Distance is calculated using the travel time of a
+reflected ultrasonic pulse:
+
+Distance (cm) = (Duration × 0.034) / 2
+
+When the detected distance is less than 60 centimeters,
+the program stops both motors and activates the right
+motor independently to change the rover's direction.
+
+### Core Programming Features
+
+- Digital input for push-button start and stop control.
+- PWM output for DC motor control.
+- Ultrasonic pulse transmission and reception.
+- Distance calculation using sensor feedback.
+- Conditional statements for obstacle detection.
+- Loops for continuous autonomous operation.
+- Serial communication for monitoring distance readings.
+
+### Arduino Pin Configuration
+
+| Component | Arduino Pin |
+| --- | --- |
+| Ultrasonic Trigger | 9 |
+| Ultrasonic Echo | 10 |
+| Right Motor | 5 |
+| Left Motor | 11 |
+| Push Button | 2 |
+
+This implementation introduced me to the relationship
+between algorithms, sensor feedback, and physical
+movement in embedded systems.
+
+
 ## Final Prototype — Solis Machina
 
 The completed prototype combines robotics with a
