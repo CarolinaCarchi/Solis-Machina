@@ -1,7 +1,7 @@
 
 # Solis Machina ☀️🤖
 
-### A little rover with a greener vision.
+### Plant a Tree, Grow a Future!🌳
 
 A Lorax-inspired, solarpunk robotics prototype exploring
 the intersection of environmental conservation, computer
@@ -20,6 +20,7 @@ science, and sustainable engineering.
 - [Hardware and Technologies](#hardware-and-technologies)
 - [Development Process](#development-process)
 - [Prototype Construction](#prototype-construction)
+- [Final Prototype](#final-prototype--solis-machina)
 - [Reflections and Limitations](#reflections-and-limitations)
 - [Future Improvements](#future-improvements)
 - [Acknowledgments](#acknowledgments)
@@ -147,6 +148,38 @@ The working mobility prototype represented an
 initial step toward the larger concept of an
 automated tree-planting rover.
 
+
+## Final Prototype — Solis Machina
+
+The completed prototype combines robotics with a
+Lorax-inspired, solarpunk aesthetic.
+
+I incorporated colorful handmade Truffula trees,
+a green exterior, and the Lorax's signature mustache
+to communicate the project's environmental purpose.
+
+The ultrasonic sensor also became part of the
+rover's character, resembling a pair of eyes.
+
+The slogan, "Plant a Tree, Grow a Future!", reflects
+my interest in reforestation and biodiversity
+restoration in Ecuador.
+
+<p align="center">
+  <img src="roverimage2.jpg" width="48%" alt="Front view of Solis Machina">
+  <img src="roverimage1.jpg" width="48%" alt="Side view of Solis Machina">
+</p>
+
+*Figures 3 and 4. The completed Solis Machina
+prototype, featuring its Lorax-inspired exterior,
+ultrasonic sensor, motorized wheels, and
+handmade Truffula trees.*
+
+The finished rover demonstrated mobility while
+serving as a proof of concept for a larger vision
+of environmentally conscious robotics.
+
+
 ## Reflections and Limitations
 
 Solis Machina introduced me to a different dimension
@@ -183,6 +216,27 @@ This experience helped me see the transition
 from a conceptual design to a physical system, as well
 as the importance of testing, debugging, and iterative
 development in both hardware and software engineering.
+
+### Engineering, Creativity, and Environmentalism
+
+One of my favorite aspects of Solis Machina was
+the opportunity to combine technical development
+with creative expression.
+
+I did not want to build a rover solely for the sake
+of demonstrating movement. I wanted its design
+to communicate why it existed and what it could
+eventually accomplish in the future.
+
+The Lorax-inspired design allowed me to communicate
+an environmental engineering concept in a playful
+and approachable way.
+
+This experience taught me that engineering,
+creativity, and environmental advocacy do not have
+to exist independently. They can complement one
+another to make technology more meaningful and
+accessible.
 
 ## Future Improvements
 
