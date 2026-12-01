@@ -117,7 +117,7 @@ Using Tinkercad allowed me to explore circuit
 connections and component interactions before
 transitioning to physical hardware.
 
-![Tinkercad Circuit Simulation](rover-tinkercad.png)
+![Tinkercad Circuit Simulation](rover%20thinkercad.png)
 
 *Figure 1. Virtual circuit prototype developed and
 tested using Autodesk Tinkercad Circuits.*
